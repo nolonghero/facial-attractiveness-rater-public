@@ -1,0 +1,42 @@
+{
+  "version": "reference-portraits-pixels-v3",
+  "width": 1122,
+  "height": 1402,
+  "front": {
+    "trichion": [560, 229],
+    "temple_left": [276, 463], "temple_right": [846, 463],
+    "glabella": [559, 493], "nasion": [560, 548],
+    "brow_outer_left": [310, 509], "brow_inner_left": [494, 497],
+    "brow_inner_right": [623, 498], "brow_outer_right": [812, 513],
+    "exocanthion_left": [356, 582], "endocanthion_left": [493, 590],
+    "iris_left": [428, 579], "eye_top_left": [428, 554], "eye_bottom_left": [428, 604],
+    "endocanthion_right": [628, 589], "exocanthion_right": [770, 582],
+    "iris_right": [695, 578], "eye_top_right": [695, 554], "eye_bottom_right": [695, 603],
+    "zygion_left": [251, 672], "zygion_right": [876, 672],
+    "nose_bridge_left": [520, 620], "nose_bridge_right": [601, 620],
+    "alare_left": [484, 775], "alare_right": [638, 777],
+    "pronasale": [562, 752], "subnasale": [560, 808],
+    "cheilion_left": [446, 911], "cheilion_right": [674, 911],
+    "crista_philtri_left": null, "labiale_superius": [558, 881], "crista_philtri_right": null,
+    "stomion": [559, 910], "labiale_inferius": [559, 960],
+    "pogonion": [559, 1070], "menton": [560, 1130],
+    "gonion_left": [317, 955], "gonion_right": [809, 955],
+    "neck_left": [331, 1160], "neck_right": [797, 1160],
+    "ear_outer_left": [180, 600], "ear_root_left": [240, 650],
+    "ear_outer_right": [959, 601], "ear_root_right": [890, 650]
+  },
+  "side": {
+    "trichion": [799, 252], "forehead_upper": [887, 399],
+    "glabella": [924, 508], "nasion": [916, 555],
+    "iris": [854, 578], "orbitale": [865, 620],
+    "porion": [466, 674], "tragion": [481, 670],
+    "pronasale": [1016, 716], "columella": [957, 752], "subnasale": [951, 782],
+    "labiale_superius": [966, 833], "stomion": [940, 863], "labiale_inferius": [954, 891],
+    "mentolabial": [921, 939], "pogonion": [929, 989], "menton": [876, 1049],
+    "gonion": [616, 923], "submental": [787, 1047], "cervical": [700, 1048]
+  },
+  "approximate": {
+    "front": ["temple_left", "temple_right", "glabella", "nasion", "zygion_left", "zygion_right", "nose_bridge_left", "nose_bridge_right", "pronasale", "pogonion", "gonion_left", "gonion_right"],
+    "side": ["orbitale", "porion", "gonion"]
+  }
+}

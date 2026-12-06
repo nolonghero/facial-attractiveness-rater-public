@@ -1,0 +1,7 @@
+{
+  "name": "Facial Attractiveness Rater",
+  "description": "An AI-powered application that analyzes a photo of a face and provides an attractiveness score and detailed feedback. Users can upload a photo or use their camera to capture an image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

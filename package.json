@@ -1,0 +1,47 @@
+{
+  "name": "facial-attractiveness-rater",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/syne": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@google/genai": "^1.25.0",
+    "@gsap/react": "^2.1.2",
+    "@mediapipe/tasks-vision": "^1.0.1",
+    "@phosphor-icons/react": "^2.1.10",
+    "gsap": "^3.15.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vercel/node": "^5.8.26",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^4.1.10"
+  },
+  "license": "MIT",
+  "description": "Experimental local-first facial landmark mapping, geometric measurements, and optional AI appearance reports.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nolonghero/facial-attractiveness-rater-public.git"
+  },
+  "homepage": "https://github.com/nolonghero/facial-attractiveness-rater-public#readme",
+  "bugs": {
+    "url": "https://github.com/nolonghero/facial-attractiveness-rater-public/issues"
+  }
+}

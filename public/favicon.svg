@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MOGWATCH">
+  <rect width="64" height="64" rx="12" fill="#2455F5"/>
+  <path d="M32 12c-11.05 0-20 8.95-20 20s8.95 20 20 20V12Z" fill="#FFFFFF"/>
+  <path d="M32 12c11.05 0 20 8.95 20 20s-8.95 20-20 20V12Z" fill="#0B0D12"/>
+  <path d="M32 12v40" stroke="#2455F5" stroke-width="3"/>
+</svg>

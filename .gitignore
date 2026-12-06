@@ -1,0 +1,35 @@
+# Dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+
+# Local credentials and environment; keep the blank example
+.env
+.env.*
+!.env.example
+*.local
+
+# Private browser profiles, audits, and internal agent state
+.codex/
+.claude/
+.agents/
+.collaboration/
+.superpowers/
+.vercel/
+test-results/
+playwright-report/
+mapping-*.png
+public/user-*-example.jpg
+*.db
+*.sqlite
+*.sqlite3
+*.har
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
